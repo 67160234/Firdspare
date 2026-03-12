@@ -1,5 +1,8 @@
-fastapi
-uvicorn
+streamlit
 pymysql
-python-multipart
-cryptography
+torch
+torchvision
+git+https://github.com/openai/CLIP.git
+numpy
+faiss-cpu
+Pillow
